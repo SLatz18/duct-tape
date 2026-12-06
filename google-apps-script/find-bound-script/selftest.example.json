@@ -1,0 +1,5 @@
+{
+  "fileId": "<a Sheet ID you can open that has a bound script>",
+  "scriptId": "<that Sheet's script ID, from Extensions → Apps Script → Project Settings>",
+  "note": "Copy to selftest.json. --selftest fails (exit 3) if the route stops returning this pair."
+}
